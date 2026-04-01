@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Green Line Property Maintenance</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: white;
+}
+
+header {
+    padding: 20px;
+    text-align: center;
+    background: black;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.hero {
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: url('https://images.unsplash.com/photo-1503387762-592deb58ef4e') center/cover;
+}
+
+.hero h1 {
+    font-size: 48px;
+}
+
+.btn {
+    background: #00c853;
+    padding: 12px 25px;
+    color: white;
+    text-decoration: none;
+    margin-top: 20px;
+    display: inline-block;
+    border-radius: 5px;
+}
+
+.section {
+    padding: 50px;
+    text-align: center;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: black;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+Green Line Property Maintenance
+</header>
+
+<section class="hero">
+    <div>
+        <h1>We Bring Your Property Back To Life</h1>
+        <a href="#" class="btn">Get a Quote</a>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="card">Painting</div>
+        <div class="card">Ceilings</div>
+        <div class="card">Decking</div>
+        <div class="card">Renovations</div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Why Choose Us</h2>
+    <p>Reliable, affordable and high-quality workmanship.</p>
+</section>
+
+<footer>
+© 2026 Green Line Property Maintenance
+</footer>
+
+</body>
+</html>
